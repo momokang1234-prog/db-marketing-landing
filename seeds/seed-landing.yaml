@@ -1,0 +1,31 @@
+goal: "리플알바 렌트/리스 DB 리드 전환을 위한 랜딩페이지 구축. Vanilla HTML/CSS/JS 정적 페이지. 타겟: 자영업자(법인) 1순위 + 20-30대(개인) 2순위. 콘텐츠 기조: 초기자금 최소화."
+
+constraints:
+  - "Vanilla HTML/CSS/JS only — no build tools or frameworks"
+  - "Mobile-first responsive design"
+  - "Two-segment branching UX at top: biz (자영업자) / young (20-30대)"
+  - "Direct merchant form link must go through landing page content — no direct form exposure"
+  - "All CTAs lead to ripplealba merchant form links"
+  - "URL parameter tracking for segment/channel identification"
+  - "Phase 2: replace 20-30s PDF guide with interactive simulator"
+
+acceptance_criteria:
+  - "Top-of-page segment selector with '당신은?' branching UI (Option A). URL parameter preserves selection (?type=biz, ?type=young). LocalStorage remembers returning visitors to skip branch on revisit."
+  - "Above-fold section with headline based on '초기자금 최소화' theme, primary CTA button, and trust signals (ripplealba partner badge, security icon)."
+  - "Lead magnet section: Biz segment gets '법인차량 리스vs렌트vs할부, 세금 차이 총정리 PDF'. Young segment gets '신용점수별 예상 리스/렌트 승인 조건 가이드 PDF'. PDF presented as downloadable lead magnet before primary CTA."
+  - "Below-fold deep content with scrollable lease/rental/installment comparison table, FAQ section for both segments, and optional ripplealba merchant info."
+  - "Three CTA zones: top (above fold), middle (after lead magnet), bottom (after deep content). All link to ripplealba merchant form with UTM tracking parameters."
+  - "Vanilla CSS Grid/Flexbox layout. URL param parsing and restoration. Smooth scroll animations. SEO meta tags (title, description, og:tags). Static hosting compatible (GitHub Pages, Netlify, Cloudflare Pages)."
+
+ontology_schema:
+  name: "Landing Page for Lease/Rental Lead Gen"
+  description: "Segmented branching landing page for ripplealba lease/rental DB marketing. Targets biz owners (primary) and young individuals (secondary) under 'minimize initial capital' content theme."
+  concepts: []
+  relationships: []
+
+metadata:
+  author: "ouroboros auto"
+  tags: ["landing-page", "db-marketing", "ripplealba", "lease-rental"]
+  version: "1.0.0"
+
+working_directory: "/Users/ganghyeon-ug/Desktop/💼 프로젝트/DB_Marketing"

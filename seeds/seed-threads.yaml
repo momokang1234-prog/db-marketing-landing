@@ -1,0 +1,29 @@
+goal: "리플알바 렌트/리스 DB 리드 발생을 위한 첫 콘텐츠: Threads 정보 비교형 쓰레드. 타겟: 자영업자(법인) + 20-30대(개인) 동시 커버. 콘텐츠 기조: 초기자금 최소화."
+
+constraints:
+  - "정보 비교형 텍스트 (5~7개 쓰레드)"
+  - "직접 업체 폼 링크 금지 — 쓰레드 마지막에 랜딩페이지로 CTA"
+  - "어느 한쪽(리스/렌트/할부) 편향 금지, 중립적 정보 제공"
+  - "두 세그먼트(자영업자/20-30대) 모두 공감 가능한 기준 제시"
+  - "URL 파라미터로 채널/키워드 추적 연동"
+
+acceptance_criteria:
+  - "키워드 3개 선정 완료: '차량 리스 vs 렌트 vs 할부', '차량 구매보다 리스', '월 30만원대 차량 리스'"
+  - "첫 쓰레드 주제: '차량 리스 vs 렌트 vs 할부 완벽 정리' — 전체 비교형"
+  - "쓰레드 구조: 훅(1) → 할부(2) → 리스(3) → 렌트(4) → 선택 기준(5~6) → CTA(7)"
+  - "CTA: 마지막 쓰레드에 랜딩페이지 링크 ('더 자세한 비교표와 내 조건에 맞는 업체 확인하기')"
+  - "CTA는 랜딩페이지로 연결 (리플알바 폼 직접 링크 금지)"
+  - "URL 파라미터 연동하여 쓰레드 유입 트래픽 추적"
+
+ontology_schema:
+  name: "Threads Content Strategy for Lease/Rental Lead Gen"
+  description: "First content piece: 5-7 thread comparison post about lease vs rental vs installment for car acquisition. Drives traffic to landing page."
+  concepts: []
+  relationships: []
+
+metadata:
+  author: "ouroboros auto"
+  tags: ["threads", "content-marketing", "db-marketing", "ripplealba"]
+  version: "1.0.0"
+
+working_directory: "/Users/ganghyeon-ug/Desktop/💼 프로젝트/DB_Marketing"
